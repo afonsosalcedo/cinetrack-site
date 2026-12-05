@@ -3,7 +3,7 @@
 // Set this to the App Store link once the app is live, e.g.
 // "https://apps.apple.com/app/id0000000000". While it is empty, the
 // download buttons open the launch-list form instead.
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/app/id6740942454";
 const BETA_EMAIL = "hello@cinetrackapp.com";
 
 // The season's dates come from the same manifest the app reads, so the
