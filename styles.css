@@ -90,6 +90,8 @@ p { margin: 0; text-wrap: pretty; }
 .top nav > a:not(.button) { color: var(--ink-mid); text-decoration: none; font-weight: 600; font-size: 15px; }
 .top nav > a:not(.button):hover { color: var(--ink); }
 @media (max-width: 760px) { .hide-narrow { display: none; } }
+.top nav > a { white-space: nowrap; }
+@media (max-width: 359px) { .hide-tiny { display: none; } }
 
 .theme-switch { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--surface-2); }
 .theme-switch button { all: unset; cursor: pointer; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; color: var(--ink-low); }
